@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 function App(){
-const [bgColor,setbgColor]=useState("")
+const [bgColor,setbgColor]=useState("");
 
  return(
 <div  style={{backgroundColor:bgColor,minHeight:"100vh",display:"flex",justifyContent:"center", alignItems:"center"}}>
